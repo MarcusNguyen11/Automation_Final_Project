@@ -1,0 +1,1840 @@
+[2026-03-22 11:39:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 11:39:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 11:39:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 11:39:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 11:39:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 11:39:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 11:39:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 11:39:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 11:39:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 11:41:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 11:41:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 11:41:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 11:42:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 11:42:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 11:42:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 11:42:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 11:42:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 11:42:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 11:54:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 11:54:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 11:54:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 11:54:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 11:54:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 11:54:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 11:54:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 11:54:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 11:54:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 11:54:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:02:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:02:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:02:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:02:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:02:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:02:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:02:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:02:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:02:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:03:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:03:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:03:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:03:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:03:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:03:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:03:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:03:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:03:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:03:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:03:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:03:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:03:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:03:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:06:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:06:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:06:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:06:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:06:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:06:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:06:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:06:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:06:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:06:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:06:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:06:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:06:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:06:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:06:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:06:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:07:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:07:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:07:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:07:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:07:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:07:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:07:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:07:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:07:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:07:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:07:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:07:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:07:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:07:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:07:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:07:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:09:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:09:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:09:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:09:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:09:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:09:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:09:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:09:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:09:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:09:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:09:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:09:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:09:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:09:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:09:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:09:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:10:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:10:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:10:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:10:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:10:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:10:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:10:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:10:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:10:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:10:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:11:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:11:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:11:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:11:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:11:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:11:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:11:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:11:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:11:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:11:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:11:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:11:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:11:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:11:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:11:55] [INFO ] Register01_Verify_Register_Successfully - [Thread-1] Setup executed...
+[2026-03-22 12:11:56] [INFO ] Register01_Verify_Register_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:11:58] [INFO ] Register01_Verify_Register_Successfully - Step 2: Click '??ng ký' link on the top right
+[2026-03-22 12:11:59] [INFO ] Register01_Verify_Register_Successfully - Step 3: Enter full name
+[2026-03-22 12:12:00] [INFO ] Register01_Verify_Register_Successfully - Step 4: Enter email
+[2026-03-22 12:12:00] [INFO ] Register01_Verify_Register_Successfully - Step 5: Enter password
+[2026-03-22 12:12:00] [INFO ] Register01_Verify_Register_Successfully - Step 6: Enter phone number
+[2026-03-22 12:12:01] [INFO ] Register01_Verify_Register_Successfully - Step 7: Enter birthday
+[2026-03-22 12:12:01] [INFO ] Register01_Verify_Register_Successfully - Step 8: Click '??ng Ky' button
+[2026-03-22 12:12:01] [INFO ] Register01_Verify_Register_Successfully - Step 9: Verify user registers successfully
+[2026-03-22 12:12:01] [INFO ] Register01_Verify_Register_Successfully - VP: Check 'Dang Ky Thanh Cong' message display
+[2026-03-22 12:12:05] [INFO ] Register01_Verify_Register_Successfully - Test completed
+[2026-03-22 12:12:05] [INFO ] Register01_Verify_Register_Successfully - Teardown executed...
+[2026-03-22 12:12:28] [INFO ] Register01_Verify_Register_Successfully - [Thread-1] Setup executed...
+[2026-03-22 12:12:29] [INFO ] Register01_Verify_Register_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:12:31] [INFO ] Register01_Verify_Register_Successfully - Step 2: Click '??ng ký' link on the top right
+[2026-03-22 12:12:33] [INFO ] Register01_Verify_Register_Successfully - Step 3: Enter full name
+[2026-03-22 12:12:34] [INFO ] Register01_Verify_Register_Successfully - Step 4: Enter email
+[2026-03-22 12:12:35] [INFO ] Register01_Verify_Register_Successfully - Step 5: Enter password
+[2026-03-22 12:12:35] [INFO ] Register01_Verify_Register_Successfully - Step 6: Enter phone number
+[2026-03-22 12:12:35] [INFO ] Register01_Verify_Register_Successfully - Step 7: Enter birthday
+[2026-03-22 12:12:36] [INFO ] Register01_Verify_Register_Successfully - Step 8: Click '??ng Ky' button
+[2026-03-22 12:12:36] [INFO ] Register01_Verify_Register_Successfully - Step 9: Verify user registers successfully
+[2026-03-22 12:12:36] [INFO ] Register01_Verify_Register_Successfully - VP: Check 'Dang Ky Thanh Cong' message display
+[2026-03-22 12:12:40] [INFO ] Register01_Verify_Register_Successfully - Test completed
+[2026-03-22 12:12:40] [INFO ] Register01_Verify_Register_Successfully - Teardown executed...
+[2026-03-22 12:14:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:14:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:14:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:14:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:14:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:14:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:14:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:14:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:14:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:14:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:20:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:20:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:20:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:20:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:20:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:20:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:20:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:20:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:20:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:20:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:20:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:20:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:20:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 12:20:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:20:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:21:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:21:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:21:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:21:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:21:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:21:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:21:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:21:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:21:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:21:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:21:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:21:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:21:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 12:21:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:21:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:22:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:22:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:22:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:22:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:22:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:22:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:22:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:22:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:22:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:22:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:22:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:22:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:22:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 12:22:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:22:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:22:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:22:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:22:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 12:23:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 12:23:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 12:23:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 12:23:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 12:23:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 12:23:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 12:23:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 12:23:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 12:23:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 12:23:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 12:23:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 12:23:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 12:23:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 12:23:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 12:23:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:01:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:01:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:01:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:01:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:01:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:01:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:01:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:01:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:01:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:01:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:01:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:01:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:01:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:01:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:01:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:01:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:01:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:01:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:01:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:01:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:01:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:01:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:02:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:02:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:02:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:02:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:02:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:02:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:02:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:02:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:02:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:02:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:02:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:02:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:02:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:02:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:02:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:03:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:03:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:03:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:03:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:03:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:03:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:03:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:03:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:03:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:03:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:03:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:03:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:03:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:03:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:03:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:03:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:03:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:04:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:04:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:04:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:04:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:04:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:04:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:04:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:04:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:04:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:04:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:04:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:04:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:04:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:04:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:04:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:04:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:04:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:04:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:04:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:04:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:04:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:04:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:04:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:04:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:05:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:05:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:05:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:05:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:05:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:05:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:05:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:05:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:05:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:05:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:05:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:05:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:05:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:05:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:05:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:05:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:05:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:05:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:05:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:05:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:05:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:05:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:05:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:05:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:05:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:05:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:06:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:08:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:08:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:08:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:08:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:08:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:08:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:08:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:08:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:08:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:08:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:08:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:08:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:08:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:08:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:08:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:08:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:08:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:08:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:08:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:08:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:08:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:08:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:08:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:08:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:08:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:08:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:08:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:08:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:08:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:08:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:09:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:09:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:09:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:09:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:09:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:09:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:09:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:09:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:09:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:12:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:12:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:12:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:12:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:12:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:12:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:12:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:12:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:12:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:12:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:12:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:12:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:12:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:12:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:12:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:12:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:12:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:12:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:12:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:12:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:12:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:13:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:13:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:13:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:13:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:13:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:13:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:13:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:13:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:13:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:13:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:13:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:13:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:13:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:13:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:13:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:13:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:13:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:13:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:13:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:13:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:13:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:13:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:13:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:13:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:14:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:14:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:14:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:14:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:14:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:14:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:14:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:14:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:14:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:14:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:14:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:14:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:14:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:15:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:15:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:15:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:15:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:15:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:15:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:15:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:15:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:15:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:15:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:15:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:15:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:15:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:15:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:15:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:15:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:15:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:26:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:26:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:26:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:26:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:26:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:26:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:26:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:26:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:26:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:26:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:26:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:26:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:26:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:26:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:26:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:31:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:31:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:31:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:31:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:31:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:31:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:31:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:31:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:31:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:31:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:31:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:31:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:31:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:31:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:31:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:36:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:36:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:36:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:36:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:36:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:36:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:36:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:36:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:36:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:36:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:36:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:36:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:36:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:36:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:36:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:36:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:36:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:36:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:36:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:36:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:36:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:37:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:37:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:44:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:44:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:44:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:44:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:44:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:44:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:44:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:44:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:44:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:44:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:44:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:44:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:44:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:47:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:47:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:47:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:48:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:48:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:48:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:48:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:48:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:48:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:48:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:48:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:48:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:48:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:50:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:50:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:50:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:50:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:50:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:50:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:50:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:50:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:50:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:50:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:50:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:50:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:50:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 15:54:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 15:54:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 15:54:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 15:54:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 15:54:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 15:54:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 15:54:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 15:54:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 15:54:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 15:54:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 15:54:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 15:54:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 15:54:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 15:54:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 15:54:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:00:51] [INFO ] Register01_Verify_Register_Successfully - [Thread-1] Setup executed...
+[2026-03-22 16:00:52] [INFO ] Register01_Verify_Register_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:00:53] [INFO ] Register01_Verify_Register_Successfully - Step 2: Click '??ng ký' link on the top right
+[2026-03-22 16:00:54] [INFO ] Register01_Verify_Register_Successfully - Step 3: Enter full name
+[2026-03-22 16:00:55] [INFO ] Register01_Verify_Register_Successfully - Step 4: Enter email
+[2026-03-22 16:00:55] [INFO ] Register01_Verify_Register_Successfully - Step 5: Enter password
+[2026-03-22 16:00:56] [INFO ] Register01_Verify_Register_Successfully - Step 6: Enter phone number
+[2026-03-22 16:00:56] [INFO ] Register01_Verify_Register_Successfully - Step 7: Enter birthday
+[2026-03-22 16:00:56] [INFO ] Register01_Verify_Register_Successfully - Test completed
+[2026-03-22 16:00:56] [INFO ] Register01_Verify_Register_Successfully - Teardown executed...
+[2026-03-22 16:02:23] [INFO ] Register01_Verify_Register_Successfully - [Thread-1] Setup executed...
+[2026-03-22 16:02:25] [INFO ] Register01_Verify_Register_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:02:26] [INFO ] Register01_Verify_Register_Successfully - Step 2: Click '??ng ký' link on the top right
+[2026-03-22 16:02:28] [INFO ] Register01_Verify_Register_Successfully - Step 3: Enter full name
+[2026-03-22 16:02:28] [INFO ] Register01_Verify_Register_Successfully - Step 4: Enter email
+[2026-03-22 16:02:29] [INFO ] Register01_Verify_Register_Successfully - Step 5: Enter password
+[2026-03-22 16:02:29] [INFO ] Register01_Verify_Register_Successfully - Step 6: Enter phone number
+[2026-03-22 16:02:30] [INFO ] Register01_Verify_Register_Successfully - Step 7: Enter birthday
+[2026-03-22 16:02:30] [INFO ] Register01_Verify_Register_Successfully - Step 8: Click '??ng Ky' button
+[2026-03-22 16:02:30] [INFO ] Register01_Verify_Register_Successfully - Step 9: Verify user registers successfully
+[2026-03-22 16:02:30] [INFO ] Register01_Verify_Register_Successfully - VP: Check 'Dang Ky Thanh Cong' message display
+[2026-03-22 16:02:34] [INFO ] Register01_Verify_Register_Successfully - Test completed
+[2026-03-22 16:02:34] [INFO ] Register01_Verify_Register_Successfully - Teardown executed...
+[2026-03-22 16:13:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:13:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:13:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:13:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:13:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:13:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:13:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:13:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:13:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:13:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:13:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:13:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:13:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:14:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:14:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:14:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:14:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:14:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:14:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:14:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:14:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:14:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:14:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:14:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:14:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:14:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:18:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:18:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:18:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:18:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:18:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:18:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:18:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:18:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:18:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:18:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:18:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:18:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:18:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:20:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:20:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:20:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:20:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:20:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:20:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:20:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:20:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:20:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:20:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:20:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:20:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:20:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:21:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:21:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:21:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:21:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:21:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:21:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:21:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:21:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:21:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:21:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:21:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:21:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:21:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:22:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:22:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:22:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:22:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:22:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:22:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:22:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:22:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:22:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:22:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:22:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:22:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:22:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:22:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 16:22:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 16:22:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:22:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:23:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:23:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:23:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:23:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:23:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:23:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:23:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:23:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:23:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:23:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:23:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:23:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:23:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:23:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:23:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:23:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:23:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:23:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:23:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:23:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:23:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:23:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:23:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:23:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:23:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:23:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:25:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:25:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:25:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:25:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:25:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:25:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:25:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:25:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:25:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:25:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:25:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:25:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:25:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:26:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:26:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:26:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:26:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:26:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:26:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:26:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:26:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:26:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:26:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:26:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:27:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:27:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:28:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:28:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:28:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:28:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:28:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:28:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:28:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:28:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:28:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:28:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:28:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:28:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 16:28:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 16:28:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:28:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:29:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:29:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:29:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:29:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:29:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:29:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:29:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:29:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:29:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:29:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:29:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:29:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:29:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:34:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:34:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:34:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:34:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:34:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:34:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:34:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:34:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:34:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:34:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:34:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:35:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:35:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:36:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:36:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:36:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:36:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:36:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:36:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:36:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:37:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:37:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:37:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:37:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:37:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:37:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:39:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:39:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:39:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:39:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:39:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:39:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:39:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:39:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:39:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:39:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:39:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:39:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:39:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:41:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:41:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:41:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:41:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:41:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:41:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:41:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:41:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:41:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:41:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:41:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:41:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:41:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:42:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:42:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:42:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:42:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:42:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:42:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:42:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:42:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:42:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:42:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:42:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:42:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:42:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:43:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:43:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:44:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:44:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:44:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:44:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:44:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:44:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:44:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:44:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:44:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:44:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:44:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:49:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:49:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:49:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:49:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:49:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:49:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:49:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:49:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:49:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:49:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:49:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:50:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:50:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:53:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:53:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:53:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:53:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:53:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:53:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:53:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:53:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:53:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:53:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:53:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:53:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:53:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:53:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:53:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:53:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:53:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:53:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:53:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:53:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:53:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:53:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:53:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:53:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:53:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:53:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 16:57:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 16:57:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 16:57:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 16:57:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 16:57:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 16:57:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 16:57:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 16:57:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 16:57:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 16:57:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 16:57:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 16:57:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 16:57:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 16:57:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 16:57:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:03:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:03:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:03:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:03:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:03:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:03:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:03:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:03:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:03:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:03:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:03:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:03:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:03:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:05:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:05:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:05:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:05:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:05:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:05:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:05:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:05:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:05:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:05:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:06:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:06:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:06:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:06:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:06:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:06:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:06:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:06:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:06:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:06:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:06:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:06:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:06:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:06:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:06:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:06:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:06:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:06:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:06:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:06:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:06:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:06:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:06:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:06:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:06:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:06:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:08:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:08:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:08:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:08:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:08:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:08:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:08:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:08:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:08:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:08:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:08:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:08:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:08:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:09:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:09:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:09:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:09:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:09:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:09:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:09:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:09:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:09:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:09:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:10:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:10:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:10:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:10:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:10:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:10:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:10:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:10:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:10:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:10:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:10:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:10:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:10:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:15:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:15:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:15:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:15:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:15:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:15:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:15:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:15:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:15:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:15:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:15:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:15:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:15:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:20:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:20:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:20:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:20:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:20:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:20:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:20:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:20:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:20:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:20:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:20:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:20:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:20:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:22:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:22:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:22:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:23:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:23:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:23:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:23:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:23:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:23:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:23:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:23:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:23:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:23:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:23:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:23:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:23:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:23:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:23:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:23:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:23:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:23:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:23:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:23:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:24:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:24:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:24:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:24:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:24:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:24:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:24:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:25:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:25:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:25:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:25:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:25:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:25:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:28:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:28:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:28:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:28:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:28:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:28:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:28:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:28:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:28:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:28:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:28:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:28:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:28:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:29:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:29:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:29:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:29:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:29:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:29:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:29:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:29:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:29:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:29:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:29:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:29:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:29:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:30:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:30:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:30:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:30:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:30:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:30:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:30:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:30:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:30:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:31:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:31:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:31:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:31:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:31:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:31:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:31:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:31:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:31:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:31:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:31:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:31:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:31:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:31:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:31:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:31:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:31:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:31:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:31:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:32:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:32:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:32:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:32:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:32:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:32:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:32:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:33:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:33:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:33:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:33:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:33:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:33:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:33:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:33:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:33:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:33:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:33:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:34:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:34:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:34:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:34:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:34:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:34:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:34:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:34:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:34:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:34:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:34:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:36:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:36:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:36:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:36:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:36:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:36:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:36:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:36:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:36:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:36:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:36:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:41:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:41:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:41:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:41:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:41:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:41:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:41:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:42:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:42:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:42:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:42:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:43:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:43:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:43:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:43:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:43:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:43:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:43:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:43:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:43:26] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:43:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:43:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:44:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:44:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:44:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:44:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:44:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:44:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:44:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:44:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:44:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:44:32] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:44:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:44:52] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:44:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:44:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:44:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:44:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:44:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:44:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:44:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:44:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:44:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:45:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:45:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:49:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:49:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:49:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:49:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:49:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:49:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:49:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:49:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:49:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:49:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:49:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:49:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:49:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:50:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:50:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:50:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:50:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:50:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:50:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:50:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:50:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:50:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:50:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:50:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:50:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:50:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:54:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:54:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:55:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:55:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:55:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:55:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:55:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:55:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:55:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:55:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:55:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 17:55:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 17:55:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 17:55:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 17:56:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 17:56:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 17:56:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 17:56:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 17:56:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 17:56:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 17:56:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 17:56:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 17:56:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 17:56:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:01:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:01:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:02:00] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:02:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:02:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:02:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:02:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:02:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:02:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:02:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:02:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:02:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:02:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:02:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:02:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:02:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:02:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:02:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:02:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:02:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:02:47] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:02:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:02:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:02:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:02:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:02:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:02:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:02:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:03:09] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:03:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:03:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:03:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:03:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:03:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:03:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:03:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:03:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:03:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:03:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:03:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:03:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:03:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:03:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:04:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:04:31] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:04:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:04:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:04:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:04:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:04:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:04:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:04:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:04:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:04:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:04:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:04:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:04:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:04:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:05:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:05:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:05:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:05:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:05:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:05:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:05:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:05:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:05:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:05:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:05:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:05:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:05:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:05:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:05:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:06:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:06:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:06:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:06:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:06:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:06:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:06:05] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:06:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:06:06] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:06:07] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:06:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:06:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:06:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:06:48] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:06:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:06:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:06:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:06:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:06:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:06:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:06:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:06:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:06:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:06:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:06:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:06:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:07:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:07:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:07:37] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:07:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:07:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:07:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:07:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:07:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:07:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:07:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:07:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:07:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:09:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:09:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:09:23] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:09:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:09:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:09:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:09:25] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:09:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:09:27] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:09:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:09:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:09:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:09:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:09:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:09:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:09:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:09:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:09:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:09:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:09:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:09:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:09:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:09:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:09:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:09:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:09:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:10:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:10:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:10:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:10:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:10:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:10:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:10:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:10:17] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:10:18] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:10:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:10:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:10:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:10:21] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:10:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:10:24] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:10:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:10:29] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:11:08] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:11:10] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:11:11] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:11:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:11:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:11:12] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:11:13] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:11:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:11:14] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:11:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:11:15] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:11:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:11:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:11:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:11:22] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:11:50] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:11:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:11:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:11:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:11:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:11:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:11:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:11:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:11:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:11:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:11:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:11:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:11:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:12:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:12:04] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:22:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:22:51] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:22:53] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:22:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:22:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:22:54] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:22:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:22:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:22:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:22:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:22:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:22:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:22:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:23:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:23:16] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:23:28] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:23:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:23:30] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:23:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:23:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:23:33] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:23:34] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:23:45] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:23:46] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:23:55] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:23:56] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:23:57] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:23:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:23:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:23:58] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:23:59] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:24:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:24:01] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:24:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:24:02] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:24:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:24:03] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:24:19] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:24:20] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 18:24:35] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - [Thread-1] Setup executed...
+[2026-03-22 18:24:36] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 18:24:38] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-22 18:24:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 3: Enter email
+[2026-03-22 18:24:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 4: Enter password
+[2026-03-22 18:24:39] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 5: Enter Click '??ng Nhâp'
+[2026-03-22 18:24:40] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 6: Click 'DashBoard' navigate to DashBoard Page
+[2026-03-22 18:24:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 7: Click 'Chinh sua ho so' to modify user information
+[2026-03-22 18:24:41] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 8: Enter phone number
+[2026-03-22 18:24:42] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 10: Enter full name
+[2026-03-22 18:24:43] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Step 11: Enter birthday
+[2026-03-22 18:24:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Click Button 'C?p nh?t'
+[2026-03-22 18:24:44] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Check 'C?p nh?t thành công thành công' message display
+[2026-03-22 18:24:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Test completed
+[2026-03-22 18:24:49] [INFO ] ModifyUserInfor01_VerifyModifyUserInforSuccess - Teardown executed...
+[2026-03-22 21:08:02] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:08:05] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:08:07] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:08:07] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:34:26] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:34:28] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:34:30] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:34:30] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:34:30] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:34:30] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:34:45] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:34:46] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:34:46] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:34:48] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:34:48] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:34:48] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:35:11] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:35:12] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:35:13] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:35:15] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:35:15] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:36:01] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:36:03] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:36:04] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:36:05] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:36:06] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:36:47] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:36:49] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:36:50] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:36:51] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:38:23] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:38:24] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:38:25] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:38:26] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:39:19] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:39:20] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:39:21] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:39:22] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:41:12] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:41:14] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:41:16] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:41:17] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:41:17] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:44:18] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:44:19] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:44:20] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:44:21] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:44:22] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:46:42] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:46:43] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:46:45] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:46:46] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:46:46] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:46:46] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:47:15] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:47:16] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:47:18] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:47:18] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:47:18] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:47:18] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:47:38] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:47:39] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:47:40] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:47:41] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:47:46] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:47:46] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:53:14] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:53:15] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:53:16] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:53:18] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:53:18] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:53:32] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:53:33] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:53:34] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:53:35] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:53:35] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 21:53:35] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:53:35] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:54:51] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:54:52] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:54:54] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:54:55] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:54:55] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 21:54:55] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:54:55] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 21:55:00] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 21:55:01] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 21:55:03] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 21:55:04] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 21:55:04] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 21:55:04] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 21:55:04] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:09:15] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:09:18] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:09:19] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:09:19] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:09:19] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:09:19] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:09:19] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:09:20] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:10:59] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:11:00] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:11:02] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:11:03] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:11:03] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:11:14] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:11:15] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:11:17] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:11:17] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:11:17] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:11:17] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:11:18] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:11:18] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:11:42] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:11:43] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:11:44] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:11:46] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:11:46] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:12:23] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:12:25] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:12:25] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:12:27] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:12:27] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:13:18] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:13:19] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:13:20] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:13:21] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:13:21] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:13:21] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:14:40] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:14:42] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:14:44] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:14:44] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:14:44] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:14:44] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:14:45] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:14:45] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:15:06] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:15:07] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:15:08] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:15:10] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:15:10] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:15:17] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:15:19] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:15:20] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:15:20] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:15:20] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:15:20] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:15:22] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:15:22] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:16:56] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:16:57] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:16:58] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:16:59] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:17:09] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:17:10] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:18:10] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:18:11] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:18:13] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:18:13] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:18:14] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:18:15] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:18:41] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:18:42] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:18:43] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:18:44] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:18:45] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:18:51] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:18:52] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:18:52] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:18:54] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:18:55] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:18:55] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:19:55] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:19:56] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:19:58] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:19:58] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:19:59] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:20:00] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:20:21] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:20:22] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:20:24] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:20:24] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:20:24] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:20:25] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:20:26] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:20:26] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:22:32] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:22:33] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:22:34] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:22:35] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:22:35] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:22:35] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:25:37] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:25:39] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:25:40] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:25:41] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:25:41] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:25:41] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:25:42] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:25:42] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:25:55] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:25:56] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:25:57] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:25:58] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:25:59] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:25:59] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:27:13] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:27:14] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:27:16] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:27:17] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:27:18] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:27:18] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:30:16] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:30:17] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:30:19] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:30:19] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:30:20] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:30:21] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:30:36] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:30:38] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:30:39] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:30:39] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:30:40] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:30:41] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:30:57] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:30:59] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:31:00] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:31:00] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:32:03] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:33:43] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:33:45] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:33:46] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:33:46] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:33:48] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:33:48] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:36:31] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:36:33] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:36:35] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:36:35] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:36:37] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:36:37] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:36:38] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:36:38] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:39:18] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:39:19] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:39:21] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:39:22] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:39:22] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:39:48] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:39:50] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:39:51] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:39:51] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:39:52] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:39:53] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:40:40] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:40:41] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:40:43] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:40:44] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:40:44] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:40:45] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:40:45] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:40:45] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 22:41:00] [INFO ] Search01_SearchWithLocation - [Thread-1] Setup executed...
+[2026-03-22 22:41:01] [INFO ] Search01_SearchWithLocation - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 22:41:03] [INFO ] Search01_SearchWithLocation - Step 2: Click Choose Location
+[2026-03-22 22:41:03] [INFO ] Search01_SearchWithLocation - Step 3: Choose Location Want To Search
+[2026-03-22 22:41:04] [INFO ] Search01_SearchWithLocation - Step 4: Click Button Search
+[2026-03-22 22:41:04] [INFO ] Search01_SearchWithLocation - Step 5: Verify Search Success
+[2026-03-22 22:41:05] [INFO ] Search01_SearchWithLocation - Test completed
+[2026-03-22 22:41:05] [INFO ] Search01_SearchWithLocation - Teardown executed...
+[2026-03-22 23:06:44] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:06:46] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:06:47] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:06:48] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:06:48] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:06:48] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:06:56] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:06:56] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:08:36] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:08:37] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:08:39] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:08:40] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:08:40] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:08:42] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:08:42] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:10:09] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:10:13] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:10:15] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:10:15] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:10:16] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:10:17] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:10:18] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:10:18] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:17:43] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:17:44] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:17:46] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:17:47] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:17:47] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:17:48] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:17:49] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:17:51] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:17:51] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:18:13] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:18:15] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:18:17] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:18:18] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:18:19] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:18:29] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:18:30] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:18:31] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:18:32] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:18:32] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:18:33] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:18:34] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:18:36] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:18:36] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:26:01] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:26:02] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:26:05] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:26:05] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:26:06] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:26:06] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:26:08] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:26:11] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:26:11] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:26:20] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:26:23] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:26:25] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:26:26] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:26:27] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:26:38] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:26:39] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:26:40] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:26:42] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:26:42] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:27:03] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:27:04] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:27:05] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:27:06] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:27:07] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:27:07] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:27:08] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:27:13] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:27:13] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:27:40] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:27:42] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:27:42] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:27:43] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:27:44] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:27:44] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:27:46] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:27:49] [INFO ] Payment01_PaymentWithNotLogin - VP: Check 'Thông báo ch?a ??ng nh?p' message display
+[2026-03-22 23:27:54] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:27:54] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...
+[2026-03-22 23:28:00] [INFO ] Payment01_PaymentWithNotLogin - [Thread-1] Setup executed...
+[2026-03-22 23:28:01] [INFO ] Payment01_PaymentWithNotLogin - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-22 23:28:02] [INFO ] Payment01_PaymentWithNotLogin - Step 2: Click Choose Location
+[2026-03-22 23:28:03] [INFO ] Payment01_PaymentWithNotLogin - Step 3: Choose Location Want To Search
+[2026-03-22 23:28:03] [INFO ] Payment01_PaymentWithNotLogin - Step 4: Click Button Search
+[2026-03-22 23:28:04] [INFO ] Payment01_PaymentWithNotLogin - Step 5: Choose Room
+[2026-03-22 23:28:05] [INFO ] Payment01_PaymentWithNotLogin - Step 6: Payment
+[2026-03-22 23:28:08] [INFO ] Payment01_PaymentWithNotLogin - VP: Check 'Thông báo ch?a ??ng nh?p' message display
+[2026-03-22 23:28:13] [INFO ] Payment01_PaymentWithNotLogin - Test completed
+[2026-03-22 23:28:13] [INFO ] Payment01_PaymentWithNotLogin - Teardown executed...

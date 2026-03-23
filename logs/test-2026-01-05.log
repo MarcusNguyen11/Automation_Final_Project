@@ -1,0 +1,51 @@
+[2026-01-05 18:49:54] [INFO ] Login01_Verify_Login_Successfully - Setup executed...
+[2026-01-05 18:49:59] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo1.cybersoft.edu.vn/
+[2026-01-05 18:49:59] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click '??ng Nh?p' link on the top right
+[2026-01-05 18:50:42] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter account
+[2026-01-05 18:50:42] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-01-05 18:50:42] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click '??ng Nh�p'
+[2026-01-05 18:50:43] [INFO ] Login01_Verify_Login_Successfully - VP1: Check 'Dang Nhap Thanh Cong' message display
+[2026-01-05 18:50:43] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-01-05 18:50:44] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...
+[2026-01-05 19:04:22] [INFO ] Login01_Verify_Login_Successfully - Setup executed...
+[2026-01-05 19:04:24] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo1.cybersoft.edu.vn/
+[2026-01-05 19:04:55] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click 'Đăng Nhập' link on the top right
+[2026-01-05 19:04:55] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter account
+[2026-01-05 19:04:55] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-01-05 19:04:55] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click 'Đăng Nhâp'
+[2026-01-05 19:04:56] [INFO ] Login01_Verify_Login_Successfully - VP1: Check 'Dang Nhap Thanh Cong' message display
+[2026-01-05 19:04:56] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-01-05 19:04:57] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...
+[2026-01-05 19:05:19] [INFO ] Login01_Verify_Login_Successfully - Setup executed...
+[2026-01-05 19:06:39] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo1.cybersoft.edu.vn/
+[2026-01-05 19:06:47] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click 'Đăng Nhập' link on the top right
+[2026-01-05 19:06:47] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter account
+[2026-01-05 19:06:47] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-01-05 19:06:47] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click 'Đăng Nhâp'
+[2026-01-05 19:06:47] [INFO ] Login01_Verify_Login_Successfully - VP1: Check 'Dang Nhap Thanh Cong' message display
+[2026-01-05 19:06:48] [INFO ] Login01_Verify_Login_Successfully - VP2: Check 'Dang xuat' link display
+[2026-01-05 19:06:48] [INFO ] Login01_Verify_Login_Successfully - VP3: Check user profile display on the top right
+[2026-01-05 19:06:48] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-01-05 19:06:48] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...
+[2026-01-05 19:20:32] [INFO ] Login01_Verify_Login_Successfully - [Thread-1] Setup executed...
+[2026-01-05 19:20:38] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo1.cybersoft.edu.vn/
+[2026-01-05 19:20:53] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click 'Đăng Nhập' link on the top right
+[2026-01-05 19:20:53] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter account
+[2026-01-05 19:20:53] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-01-05 19:20:53] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click 'Đăng Nhâp'
+[2026-01-05 19:20:54] [INFO ] Login01_Verify_Login_Successfully - VP1: Check 'Dang Nhap Thanh Cong' message display
+[2026-01-05 19:20:54] [INFO ] Login01_Verify_Login_Successfully - VP2: Check 'Dang xuat' link display
+[2026-01-05 19:20:54] [INFO ] Login01_Verify_Login_Successfully - VP3: Check user profile display on the top right
+[2026-01-05 19:20:54] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-01-05 19:20:54] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...
+[2026-01-05 19:20:56] [INFO ] Login01_Verify_Login_Successfully - [Thread-1] Setup executed...
+[2026-01-05 19:20:58] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo1.cybersoft.edu.vn/
+[2026-01-05 19:21:24] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click 'Đăng Nhập' link on the top right
+[2026-01-05 19:21:24] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter account
+[2026-01-05 19:21:24] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-01-05 19:21:24] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click 'Đăng Nhâp'
+[2026-01-05 19:21:25] [INFO ] Login01_Verify_Login_Successfully - VP1: Check 'Dang Nhap Thanh Cong' message display
+[2026-01-05 19:21:26] [INFO ] Login01_Verify_Login_Successfully - VP2: Check 'Dang xuat' link display
+[2026-01-05 19:21:26] [INFO ] Login01_Verify_Login_Successfully - VP3: Check user profile display on the top right
+[2026-01-05 19:21:26] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-01-05 19:21:26] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...

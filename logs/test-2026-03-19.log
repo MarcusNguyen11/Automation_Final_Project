@@ -1,0 +1,180 @@
+[2026-03-19 16:05:52] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:06:00] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:06:02] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:06:04] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:06:04] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:06:50] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:06:51] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:06:52] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:06:54] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:06:54] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:07:56] [INFO ] Login01_Verify_Login_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:07:58] [INFO ] Login01_Verify_Login_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:07:59] [INFO ] Login01_Verify_Login_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:08:00] [INFO ] Login01_Verify_Login_Successfully - Step 3: Enter email
+[2026-03-19 16:08:00] [INFO ] Login01_Verify_Login_Successfully - Step 4: Enter password
+[2026-03-19 16:08:00] [INFO ] Login01_Verify_Login_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:08:01] [INFO ] Login01_Verify_Login_Successfully - VP: Check user profile display on the top right
+[2026-03-19 16:08:02] [INFO ] Login01_Verify_Login_Successfully - Test completed
+[2026-03-19 16:08:02] [INFO ] Login01_Verify_Login_Successfully - Teardown executed...
+[2026-03-19 16:08:49] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:08:51] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:08:51] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:08:54] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 16:08:54] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 16:08:54] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:08:55] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 16:09:06] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:09:06] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:09:36] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:09:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:09:38] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:09:39] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 16:09:39] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 16:09:39] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:09:40] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 16:09:41] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:09:42] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:10:33] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:10:34] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:10:35] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:10:36] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 16:10:36] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 16:10:36] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:10:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 16:10:38] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:10:38] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:16:08] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:16:09] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:16:10] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:16:11] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 16:16:11] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 16:16:11] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:16:12] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 16:16:13] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:16:13] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 16:29:22] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 16:29:24] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 16:29:26] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 16:29:27] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 16:29:27] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 16:29:27] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 16:29:28] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 16:29:39] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 16:29:39] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:02:59] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:03:03] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:03:05] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:03:06] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:03:06] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:03:06] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:03:07] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:03:07] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:03:08] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:13:45] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:13:46] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:13:48] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:13:49] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:13:49] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:13:49] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:13:50] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:13:51] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:13:51] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:14:52] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:14:54] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:14:55] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:14:56] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:14:56] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:14:56] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:14:57] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:14:57] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:14:58] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:15:58] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:15:59] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:16:00] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:16:02] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:16:02] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:16:02] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:16:03] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:16:04] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:16:04] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:22:34] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:22:35] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:22:36] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:22:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:22:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:22:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:22:38] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:22:39] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:22:39] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:22:39] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:23:05] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:23:06] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:23:08] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:23:08] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:23:08] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:23:08] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:23:09] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:23:10] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:23:10] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:23:10] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:25:38] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:25:40] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:25:41] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:25:42] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:25:42] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:25:42] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:25:43] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:25:43] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:25:43] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:25:43] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:26:34] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:26:36] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:26:37] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:26:38] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:26:38] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:26:38] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:26:39] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:26:40] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:26:40] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:26:40] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:27:12] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:27:13] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:27:14] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:27:15] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:27:15] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:27:15] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:27:16] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:27:17] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:27:17] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:27:17] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:27:57] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:27:58] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:27:59] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:28:00] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:28:00] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:28:00] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:28:01] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:28:02] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:28:02] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:28:03] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:28:21] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:28:22] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:28:24] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:28:25] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:28:25] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:28:25] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:28:25] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:28:26] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:28:27] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:28:27] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...
+[2026-03-19 18:28:47] [INFO ] Logout01_Verify_Logout_Successfully - [Thread-1] Setup executed...
+[2026-03-19 18:28:48] [INFO ] Logout01_Verify_Logout_Successfully - Step 1: Go to https://demo5.cybersoft.edu.vn/
+[2026-03-19 18:28:49] [INFO ] Logout01_Verify_Logout_Successfully - Step 2: Click '??ng nh?p' link on the top right
+[2026-03-19 18:28:50] [INFO ] Logout01_Verify_Logout_Successfully - Step 3: Enter email
+[2026-03-19 18:28:50] [INFO ] Logout01_Verify_Logout_Successfully - Step 4: Enter password
+[2026-03-19 18:28:50] [INFO ] Logout01_Verify_Logout_Successfully - Step 5: Enter Click '??ng Nhâp'
+[2026-03-19 18:28:51] [INFO ] Logout01_Verify_Logout_Successfully - Step 6: Enter Click '??ng Xu?t'
+[2026-03-19 18:28:52] [INFO ] Logout01_Verify_Logout_Successfully - VP: Check user profile display on the top right
+[2026-03-19 18:28:52] [INFO ] Logout01_Verify_Logout_Successfully - Test completed
+[2026-03-19 18:28:52] [INFO ] Logout01_Verify_Logout_Successfully - Teardown executed...

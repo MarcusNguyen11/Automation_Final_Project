@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T21:40:34 ICT" name="Gradle suite" finished-at="2026-03-23T21:40:45 ICT" duration-ms="11168">
+    <groups>
+    </groups>
+    <test started-at="2026-03-23T21:40:34 ICT" name="Gradle test" finished-at="2026-03-23T21:40:45 ICT" duration-ms="11168">
+      <class name="testcases.register.Register04_RegisterOnLoginForm">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:34 ICT" name="beforeSuite" finished-at="2026-03-23T21:40:34 ICT" duration-ms="143" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="setup(java.lang.String)[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:34 ICT" name="setup" finished-at="2026-03-23T21:40:35 ICT" duration-ms="1536" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method is-config="true" signature="beforeMethod(java.lang.reflect.Method)[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:35 ICT" name="beforeMethod" finished-at="2026-03-23T21:40:37 ICT" duration-ms="1321" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testcases.register.Register04_RegisterOnLoginForm.Register04_RegisterWhenUserInLoginScreen()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="Register04_RegisterWhenUserInLoginScreen()[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:37 ICT" name="Register04_RegisterWhenUserInLoginScreen" description="Verify that user can register when user in login screen" finished-at="2026-03-23T21:40:45 ICT" duration-ms="7946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Register04_RegisterWhenUserInLoginScreen -->
+        <test-method is-config="true" signature="afterMethod(org.testng.ITestResult)[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:45 ICT" name="afterMethod" finished-at="2026-03-23T21:40:45 ICT" duration-ms="109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=Register04_RegisterWhenUserInLoginScreen status=SUCCESS method=Register04_RegisterOnLoginForm.Register04_RegisterWhenUserInLoginScreen()[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:45 ICT" name="teardown" finished-at="2026-03-23T21:40:45 ICT" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:testcases.register.Register04_RegisterOnLoginForm@5357c287]" started-at="2026-03-23T21:40:45 ICT" name="afterSuite" finished-at="2026-03-23T21:40:45 ICT" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- testcases.register.Register04_RegisterOnLoginForm -->
+    </test> <!-- Gradle test -->
+  </suite> <!-- Gradle suite -->
+</testng-results>
